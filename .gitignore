@@ -1,0 +1,28 @@
+# Gradle
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# IDE
+.idea/
+*.iml
+*.swp
+*~
+
+# Local config
+local.properties
+
+# SDK (if installed locally)
+.sdk/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Kotlin
+*.class
+*.kotlin_module
+
+# APK signing
+*.jks
+*.keystore
